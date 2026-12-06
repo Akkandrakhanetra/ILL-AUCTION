@@ -1,0 +1,201 @@
+full_name,country,primary_role,secondary_role,batting_style,bowling_style,player_category,base_price,international_status,auction_group,is_marquee,is_protected
+Sanju Samson,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Ruturaj Gaikwad,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Kartik Sharma,India,WICKETKEEPER,,,,UNCAPPED,0.30,INDIAN,WICKETKEEPERS,f,f
+Shivam Dube,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Ayush Mhatre,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Sarfaraz Khan,India,BATTER,,RHB,RIGHT ARM LEG SPIN,CAPPED,0.75,INDIAN,BATTERS,f,f
+Dewald Brevis,South Africa,BATTER,,,,,2.00,OVERSEAS,BATTERS,f,f
+Jamie Overton,England,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Urvil Patel,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Prashant Veer,India,ALL_ROUNDER,,,LEFT ARM SLOW ORTHODOX,UNCAPPED,0.30,INDIAN,ALL_ROUNDERS,f,f
+Matthew Short,Australia,ALL_ROUNDER,,,RIGHT ARM OFF SPIN,CAPPED,1.50,OVERSEAS,ALL_ROUNDERS,f,f
+Anshul Kamboj,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Noor Ahmad,Afghanistan,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Matt Henry,New Zealand,BOWLER,,,RIGHT ARM FAST MEDIUM,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+Akeal Hosein,West Indies,BOWLER,,,LEFT ARM SLOW ORTHODOX,CAPPED,2.00,OVERSEAS,SPINNERS,f,f
+Mukesh Choudhary,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Gurjapneet Singh,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Khaleel Ahmed,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Rahul Chahar,India,BOWLER,,RHB,RIGHT ARM LEG SPIN,CAPPED,1.00,INDIAN,SPINNERS,f,f
+Spencer Johnson,Australia,BOWLER,,LHB,LEFT ARM FAST,CAPPED,1.50,OVERSEAS,FAST_BOWLERS,f,f
+KL Rahul,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Pathum Nissanka,Sri Lanka,BATTER,,RHB,,CAPPED,0.75,OVERSEAS,BATTERS,f,f
+Tristan Stubbs,South Africa,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Sameer Rizvi,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Nitish Rana,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+David Miller,South Africa,BATTER,,LHB,,CAPPED,2.00,OVERSEAS,BATTERS,f,f
+Axar Patel,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Ashutosh Sharma,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Abishek Porel,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Sahil Parakh,India,BATTER,,LHB,RIGHT ARM OFF SPIN,UNCAPPED,0.30,INDIAN,BATTERS,f,f
+Karun Nair,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Madhav Tiwari,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Vipraj Nigam,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Auqib Nabi,India,BOWLER,,,,,,INDIAN,,f,f
+Kyle Jamieson,New Zealand,BOWLER,,RHB,RIGHT ARM FAST,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+Kuldeep Yadav,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Lungi Ngidi,South Africa,BOWLER,,,RIGHT ARM FAST MEDIUM,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+Thangarasu Natarajan,India,,,,,,2.00,INDIAN,,f,f
+Dushmantha Chameera,Sri Lanka,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Mitchell Starc,Australia,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Mukesh Kumar,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Vijay Tripurana,India,,,,,,2.00,INDIAN,,f,f
+Shubman Gill,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Sai Sudharsan,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Jos Buttler,England,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Washington Sundar,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Rahul Tewatia,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Glenn Phillips,New Zealand,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Jason Holder,West Indies,ALL_ROUNDER,,,RIGHT ARM FAST,CAPPED,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Nishant Sindhu,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Rashid Khan,Afghanistan,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Kagiso Rabada,South Africa,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Shahrukh Khan,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Arshad Khan,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Kumar Kushagra,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Prasidh Krishna,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Mohammed Siraj,India,BOWLER,,,,,,INDIAN,,f,f
+Ashok Sharma,India,BOWLER,,RHB,RIGHT ARM FAST,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Kulwant Khejroliya,India,BOWLER,,LHB,LEFT ARM FAST MEDIUM,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Manav Suthar,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Ravisrinivasan Sai Kishore,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Angkrish Raghuvanshi,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Finn Allen,New Zealand,BATTER,,,,CAPPED,2.00,OVERSEAS,BATTERS,f,f
+Ajinkya Rahane,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Cameron Green,Australia,ALL_ROUNDER,,RHB,RIGHT ARM FAST,CAPPED,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Rinku Singh,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Rovman Powell,West Indies,BATTER,,,,,2.00,OVERSEAS,BATTERS,f,f
+Ramandeep Singh,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Manish Pandey,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Anukul Roy,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Sunil Narine,West Indies,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Tim Seifert,New Zealand,WICKETKEEPER,,,,CAPPED,1.50,OVERSEAS,WICKETKEEPERS,f,f
+Tejasvi Dahiya,India,WICKETKEEPER,,,,,,INDIAN,WICKETKEEPERS,f,f
+Kartik Tyagi,India,BOWLER,,RHB,RIGHT ARM FAST,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Varun Chakravarthy,India,,,,,,,INDIAN,,f,f
+Saurabh Dubey,India,BOWLER,,,,,,INDIAN,,f,f
+Vaibhav Arora,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Blessing Muzarabani,Zimbabwe,BOWLER,,RHB,RIGHT ARM FAST,CAPPED,0.75,OVERSEAS,FAST_BOWLERS,f,f
+Matheesha Pathirana,Sri Lanka,BOWLER,,RHB,RIGHT ARM FAST,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+Navdeep Saini,India,BOWLER,,RHB,RIGHT ARM FAST,CAPPED,0.75,INDIAN,FAST_BOWLERS,f,f
+Mitchell Marsh,Australia,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Rishabh Pant,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Josh Inglis,Australia,WICKETKEEPER,,,,CAPPED,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Nicholas Pooran,West Indies,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Aiden Markram,South Africa,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Ayush Badoni,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+M D Choudhary,India,BOWLER,,,,,,INDIAN,,f,f
+Abdul Samad,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Himmat Singh,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Shahbaz Ahmed,India,,,,,,2.00,INDIAN,,f,f
+George Linde,South Africa,ALL_ROUNDER,,,LEFT ARM SLOW ORTHODOX,CAPPED,1.00,OVERSEAS,ALL_ROUNDERS,f,f
+Mohammed Shami,India,,,,,,2.00,INDIAN,,f,f
+Akshat Raghuwanshi,India,BATTER,,RHB,,UNCAPPED,0.30,INDIAN,BATTERS,f,f
+A A Kulkarni,India,,,,,,2.00,INDIAN,,f,f
+Avesh Khan,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Arjun Tendulkar,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Mayank Yadav,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Digvesh Rathi,India,,,,,,2.00,INDIAN,,f,f
+Akash Singh,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Anrich Nortje,South Africa,BOWLER,,RHB,RIGHT ARM FAST,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+M Siddharth,India,BOWLER,,,,,,INDIAN,,f,f
+Mohsin Khan,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Prince Yadav,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Ryan Rickelton,South Africa,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Tilak Varma,India,BATTER,,,,,,INDIAN,BATTERS,f,f
+Naman Dhir,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Rohit Sharma,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Suryakumar Yadav,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Hardik Pandya,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Will Jacks,England,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Quinton de Kock,South Africa,WICKETKEEPER,,,,CAPPED,1.00,OVERSEAS,WICKETKEEPERS,f,f
+Sherfane Rutherford,West Indies,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Corbin Bosch,South Africa,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Mitchell Santner,New Zealand,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Deepak Chahar,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Shardul Thakur,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Raj Angad Bawa,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Krish Bhagat,India,ALL_ROUNDER,,,RIGHT ARM FAST,UNCAPPED,0.30,INDIAN,ALL_ROUNDERS,f,f
+Trent Boult,New Zealand,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Jasprit Bumrah,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Robin Minz,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Allah Mohammad Ghazanfar,Afghanistan,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Danish Malewar,India,BATTER,,RHB,RIGHT ARM LEG SPIN,UNCAPPED,0.30,INDIAN,BATTERS,f,f
+Ashwani Kumar,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Mayank Markande,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Raghu Sharma,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Prabhsimran Singh,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Shreyas Iyer,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Cooper Connolly,Australia,ALL_ROUNDER,,,LEFT ARM SLOW ORTHODOX,CAPPED,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Priyansh Arya,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Marcus Stoinis,Australia,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Suryansh Shedge,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Shashank Singh,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Nehal Wadhera,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Azmatullah Omarzai,Afghanistan,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Marco Jansen,South Africa,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Xavier Bartlett,Australia,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Vishnu Vinod,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Harpreet Brar,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Vijaykumar Vyshak,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Arshdeep Singh,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Ben Dwarshuis,Australia,BOWLER,,LHB,LEFT ARM FAST MEDIUM,CAPPED,1.00,OVERSEAS,FAST_BOWLERS,f,f
+Lockie Ferguson,New Zealand,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Yash Thakur,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Yuzvendra Chahal,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Vaibhav Suryavanshi,India,,,,,,2.00,INDIAN,,f,f
+Dhruv Jurel,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Yashasvi Jaiswal,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Donovan Ferreira,South Africa,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Riyan Parag,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Ravindra Jadeja,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Shubham Dubey,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Shimron Hetmyer,West Indies,BATTER,,,,,2.00,OVERSEAS,BATTERS,f,f
+Jofra Archer,England,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Dasun Shanaka,Sri Lanka,ALL_ROUNDER,,,RIGHT ARM FAST,CAPPED,0.75,OVERSEAS,ALL_ROUNDERS,f,f
+Tushar Deshpande,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Nandre Burger,South Africa,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Lhuan-dre Pretorius,South Africa,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Ravi Singh,India,WICKETKEEPER,,,,UNCAPPED,0.30,INDIAN,WICKETKEEPERS,f,f
+Adam Milne,New Zealand,BOWLER,,RHB,RIGHT ARM FAST,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+Brijesh Sharma,India,BOWLER,,RHB,RIGHT ARM FAST,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Sushant Mishra,India,BOWLER,,LHB,LEFT ARM FAST,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Ravi Bishnoi,India,BOWLER,,RHB,RIGHT ARM LEG SPIN,CAPPED,2.00,INDIAN,SPINNERS,f,f
+Sandeep Sharma,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Yash Raj Punja,India,BOWLER,,RHB,RIGHT ARM LEG SPIN,UNCAPPED,0.30,INDIAN,SPINNERS,f,f
+Virat Kohli,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Rajat Patidar,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Devdutt Padikkal,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Tim David,Australia,BATTER,,,,,2.00,OVERSEAS,BATTERS,f,f
+Krunal Pandya,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Venkatesh Iyer,India,ALL_ROUNDER,,LHB,RIGHT ARM MEDIUM,CAPPED,2.00,INDIAN,ALL_ROUNDERS,f,f
+Philip Salt,England,,,,,,2.00,OVERSEAS,,f,f
+Jitesh Sharma,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Jacob Bethell,England,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Romario Shepherd,West Indies,ALL_ROUNDER,,,,,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Bhuvneshwar Kumar,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Rasikh Salam,India,BOWLER,,,,,,INDIAN,,f,f
+Abhinandan Singh,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Jacob Duffy,New Zealand,BOWLER,,,RIGHT ARM FAST MEDIUM,CAPPED,2.00,OVERSEAS,FAST_BOWLERS,f,f
+Josh Hazlewood,Australia,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Suyash Sharma,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Heinrich Klaasen,South Africa,WICKETKEEPER,,,,,2.00,OVERSEAS,WICKETKEEPERS,f,f
+Ishan Kishan,India,WICKETKEEPER,,,,,2.00,INDIAN,WICKETKEEPERS,f,f
+Abhishek Sharma,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Travis Head,Australia,BATTER,,,,,2.00,OVERSEAS,BATTERS,f,f
+Nitish Kumar Reddy,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Salil Arora,India,WICKETKEEPER,,,,UNCAPPED,0.30,INDIAN,WICKETKEEPERS,f,f
+Aniket Verma,India,BATTER,,,,,2.00,INDIAN,BATTERS,f,f
+Shivang Kumar,India,ALL_ROUNDER,,,LEFT ARM SLOW UNORTHODOX,UNCAPPED,0.30,INDIAN,ALL_ROUNDERS,f,f
+Pat Cummins,Australia,BOWLER,,,,,2.00,OVERSEAS,,f,f
+Ravichandran Smaran,India,,,,,,2.00,INDIAN,,f,f
+Liam Livingstone,England,ALL_ROUNDER,,,RIGHT ARM LEG SPIN,CAPPED,2.00,OVERSEAS,ALL_ROUNDERS,f,f
+Harsh Dubey,India,ALL_ROUNDER,,,,,2.00,INDIAN,ALL_ROUNDERS,f,f
+Harshal Patel,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Eshan Malinga,Sri Lanka,BOWLER,,,,,2.00,OVERSEAS,,f,f
+David Payne,England,BOWLER,,,,,,OVERSEAS,,f,f
+Sakib Hussain,India,BOWLER,,RHB,RIGHT ARM FAST,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Jaydev Unadkat,India,BOWLER,,,,,2.00,INDIAN,,f,f
+Praful Hinge,India,BOWLER,,RHB,RIGHT ARM FAST,UNCAPPED,0.30,INDIAN,FAST_BOWLERS,f,f
+Dilshan Madushanka,Sri Lanka,BOWLER,,,,,,OVERSEAS,,f,f

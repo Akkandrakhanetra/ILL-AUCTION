@@ -1,0 +1,2 @@
+ALTER TABLE auction_rooms
+    ADD COLUMN next_lot_at TIMESTAMP WITH TIME ZONE;

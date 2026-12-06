@@ -1,0 +1,2 @@
+ALTER TABLE auction_rooms
+    ADD COLUMN auto_simulate BOOLEAN NOT NULL DEFAULT FALSE;

@@ -1,0 +1,2 @@
+ALTER TABLE room_franchises
+ADD COLUMN manager_submitted BOOLEAN NOT NULL DEFAULT FALSE;
